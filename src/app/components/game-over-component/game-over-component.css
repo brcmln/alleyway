@@ -1,0 +1,6 @@
+.game-over {
+  @apply absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-black bg-opacity-80 text-white p-[20px] rounded-[10px] text-center;
+}
+.game-over button {
+  @apply mt-[10px] px-[16px] py-[8px] cursor-pointer;
+}

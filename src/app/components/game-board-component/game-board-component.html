@@ -1,0 +1,9 @@
+<div class="game-container" tabindex="0">
+  <canvas #gameCanvas width="600" height="400" class="absolute top-0 left-0" style="pointer-events: none;"></canvas>
+  <app-paddle></app-paddle>
+  <app-ball (positionChange)="onBallMove($event)"></app-ball>
+  <app-score></app-score>
+  @if(isGameOver) {
+    <app-game-over (restart)="resetGame()"></app-game-over>
+  }
+</div>

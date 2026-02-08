@@ -1,0 +1,6 @@
+.score {
+  @apply absolute top-[10px] left-[10px] text-[18px] text-gray-800;
+}
+.score span {
+  @apply mr-[20px];
+}

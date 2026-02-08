@@ -1,0 +1,3 @@
+.ball {
+  @apply absolute w-[15px] h-[15px] bg-red-500 rounded-full;
+}

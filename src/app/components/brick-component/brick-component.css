@@ -1,0 +1,7 @@
+.brick {
+  @apply absolute w-[75px] h-[30px] border border-black transition-all duration-200;
+}
+
+.brick--hit {
+  @apply opacity-0 scale-90;
+}

@@ -1,0 +1,7 @@
+.game-container {
+  @apply relative w-[600px] h-[400px] bg-gray-200 overflow-hidden outline-none;
+}
+
+canvas {
+  @apply absolute top-0 left-0;
+}
